@@ -1,0 +1,350 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "X:\\ProyectosVS\\source\\repos\\Zendy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C62CE34E-15A4-4613-AD13-36021BA80163}|src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.infrastructure\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62CE34E-15A4-4613-AD13-36021BA80163}|src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|solutionrelative:src\\ecommerce.infrastructure\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|solutionrelative:src\\ecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.domain\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|solutionrelative:src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.domain\\entities\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54538EAC-9C07-4D96-B8F0-8BEA3CB6DA1F}|src\\Ecommerce.Application\\Ecommerce.Application.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.application\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54538EAC-9C07-4D96-B8F0-8BEA3CB6DA1F}|src\\Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:src\\ecommerce.application\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.api\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|solutionrelative:src\\ecommerce.api\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54538EAC-9C07-4D96-B8F0-8BEA3CB6DA1F}|src\\Ecommerce.Application\\Ecommerce.Application.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.application\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54538EAC-9C07-4D96-B8F0-8BEA3CB6DA1F}|src\\Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:src\\ecommerce.application\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62CE34E-15A4-4613-AD13-36021BA80163}|src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.infrastructure\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62CE34E-15A4-4613-AD13-36021BA80163}|src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|solutionrelative:src\\ecommerce.infrastructure\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.domain\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54538EAC-9C07-4D96-B8F0-8BEA3CB6DA1F}|src\\Ecommerce.Application\\Ecommerce.Application.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54538EAC-9C07-4D96-B8F0-8BEA3CB6DA1F}|src\\Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:src\\ecommerce.application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.domain\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62CE34E-15A4-4613-AD13-36021BA80163}|src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62CE34E-15A4-4613-AD13-36021BA80163}|src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|solutionrelative:src\\ecommerce.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.api\\controller\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|solutionrelative:src\\ecommerce.api\\controller\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.api\\controller\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F041D989-FD00-4B50-A896-E3F60E179404}|src\\Ecommerce.Api\\Ecommerce.Api.csproj|solutionrelative:src\\ecommerce.api\\controller\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54538EAC-9C07-4D96-B8F0-8BEA3CB6DA1F}|src\\Ecommerce.Application\\Ecommerce.Application.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54538EAC-9C07-4D96-B8F0-8BEA3CB6DA1F}|src\\Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:src\\ecommerce.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F57366E-8CC7-4B11-A1E2-282E7FD639BA}|src\\Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62CE34E-15A4-4613-AD13-36021BA80163}|src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|x:\\proyectosvs\\source\\repos\\zendy\\src\\ecommerce.infrastructure\\ecommerce.infrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C62CE34E-15A4-4613-AD13-36021BA80163}|src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|solutionrelative:src\\ecommerce.infrastructure\\ecommerce.infrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Infrastructure\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Infrastructure\\Repositories\\AuthRepository.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Infrastructure\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "src\\Ecommerce.Infrastructure\\Repositories\\AuthRepository.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAgwDIAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:33:43.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Application\\Interfaces\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Application\\Interfaces\\IAuthRepository.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Application\\Interfaces\\IAuthRepository.cs",
+              "RelativeToolTip": "src\\Ecommerce.Application\\Interfaces\\IAuthRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwA4AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:21:08.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\Controller\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Api\\Controller\\AuthController.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\Controller\\AuthController.cs",
+              "RelativeToolTip": "src\\Ecommerce.Api\\Controller\\AuthController.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBUAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:19:11.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Api\\Program.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\Program.cs",
+              "RelativeToolTip": "src\\Ecommerce.Api\\Program.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAIAwwEkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:04:30.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Application\\Interfaces\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Application\\Interfaces\\ICartRepository.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Application\\Interfaces\\ICartRepository.cs",
+              "RelativeToolTip": "src\\Ecommerce.Application\\Interfaces\\ICartRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAkAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T17:01:24.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Domain\\Entities\\ApplicationUser.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "src\\Ecommerce.Domain\\Entities\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:36:23.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\Controller\\CartController.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Api\\Controller\\CartController.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\Controller\\CartController.cs",
+              "RelativeToolTip": "src\\Ecommerce.Api\\Controller\\CartController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T17:04:54.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Api\\appsettings.json",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\appsettings.json",
+              "RelativeToolTip": "src\\Ecommerce.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T22:26:24.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthDto.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\AuthDto.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Domain\\Entities\\AuthDto.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\AuthDto.cs",
+              "RelativeToolTip": "src\\Ecommerce.Domain\\Entities\\AuthDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:22:51.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Infrastructure\\Repositories\\CartRepository.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Infrastructure\\Repositories\\CartRepository.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Infrastructure\\Repositories\\CartRepository.cs",
+              "RelativeToolTip": "src\\Ecommerce.Infrastructure\\Repositories\\CartRepository.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAMwBcAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T17:08:48.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Application\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Application\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Application\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "src\\Ecommerce.Application\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:14:11.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\CartItem.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Domain\\Entities\\CartItem.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\CartItem.cs",
+              "RelativeToolTip": "src\\Ecommerce.Domain\\Entities\\CartItem.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAiwBAAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T17:00:39.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\Cart.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Domain\\Entities\\Cart.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\Cart.cs",
+              "RelativeToolTip": "src\\Ecommerce.Domain\\Entities\\Cart.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T16:59:40.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Domain\\Entities\\Order.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "src\\Ecommerce.Domain\\Entities\\Order.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBsAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:07:44.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "src\\Ecommerce.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAQwCMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:21:39.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Application\\Services\\ProductService.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "src\\Ecommerce.Application\\Services\\ProductService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:17:51.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\Controller\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Api\\Controller\\ProductsController.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Api\\Controller\\ProductsController.cs",
+              "RelativeToolTip": "src\\Ecommerce.Api\\Controller\\ProductsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:04:17.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ecommerce.Infrastructure",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj",
+              "RelativeToolTip": "src\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T15:51:28.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "src\\Ecommerce.Domain\\Entities\\Product.cs",
+              "ToolTip": "X:\\ProyectosVS\\source\\repos\\Zendy\\src\\Ecommerce.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "src\\Ecommerce.Domain\\Entities\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:07:50.46Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

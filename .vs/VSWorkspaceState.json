@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\Ecommerce.Api",
+    "\\src\\Ecommerce.Application",
+    "\\src\\Ecommerce.Domain",
+    "\\src\\Ecommerce.Domain\\Entities",
+    "\\src\\Ecommerce.Infrastructure",
+    "\\src\\Ecommerce.Infrastructure\\Data",
+    "\\src\\Ecommerce.Infrastructure\\Repositories"
+  ],
+  "SelectedNode": "\\src\\Ecommerce.Infrastructure\\Data\\EcommerceDbContext.cs",
+  "PreviewInSolutionExplorer": false
+}

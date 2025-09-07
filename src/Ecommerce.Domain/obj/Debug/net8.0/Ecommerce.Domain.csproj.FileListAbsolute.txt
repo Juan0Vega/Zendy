@@ -1,0 +1,15 @@
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.deps.json
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.runtimeconfig.json
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.dll
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.pdb
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.csproj.AssemblyReference.cache
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.AssemblyInfoInputs.cache
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.AssemblyInfo.cs
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.csproj.CoreCompileInputs.cache
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.sourcelink.json
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.dll
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\refint\Ecommerce.Domain.dll
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.pdb
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.genruntimeconfig.cache
+X:\ProyectosVS\source\repos\Zendy\src\Ecommerce.Domain\obj\Debug\net8.0\ref\Ecommerce.Domain.dll
